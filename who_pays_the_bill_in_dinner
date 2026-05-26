@@ -1,0 +1,7 @@
+import random
+a = input("Enter the people's names separated by commas: ")
+name_list = a.split(",")
+list_numbers_of_element = len(name_list)
+b = random.randint(0, list_numbers_of_element - 1)
+print(name_list[b])
+
